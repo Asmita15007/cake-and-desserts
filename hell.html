@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Cakes - Fresh Baked Daily</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Delicious Cakes</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home" class="hero">
+        <h2>Fresh Cakes Baked with Love</h2>
+        <p>Handmade desserts for birthdays, weddings, and celebrations.</p>
+        <button id="cta-btn">Explore Menu</button>
+    </section>
+    
+    <section id="menu">
+        <h2>Our Cake Selection</h2>
+        <div class="cake-container">
+            <div class="cake-card" data-name="Chocolate Cake" data-price="25">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=250" alt="Chocolate Cake">
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate layers with ganache. $25</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="cake-card" data-name="Vanilla Cake" data-price="20">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=250" alt="Vanilla Cake">
+                <h3>Vanilla Cake</h3>
+                <p>Light and fluffy vanilla sponge. $20</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="cake-card" data-name="Red Velvet Cake" data-price="30">
+                <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=250" alt="Red Velvet Cake">
+                <h3>Red Velvet Cake</h3>
+                <p>Moist red velvet with cream cheese frosting. $30</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="cake-card" data-name="Strawberry Shortcake" data-price="28">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=250" alt="Strawberry Shortcake">
+                <h3>Strawberry Shortcake</h3>
+                <p>Fresh strawberries on biscuit layers. $28</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="cake-card" data-name="Carrot Cake" data-price="26">
+                <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=250" alt="Carrot Cake">
+                <h3>Carrot Cake</h3>
+                <p>Spiced carrot with walnuts and frosting. $26</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="cake-card" data-name="Tiramisu Cake" data-price="32">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=250" alt="Tiramisu Cake">
+                <h3>Tiramisu Cake</h3>
+                <p>Coffee-soaked layers with mascarpone. $32</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+        <div id="cart">
+            <h3>Your Cart</h3>
+            <ul id="cart-items"></ul>
+            <p>Total: $<span id="total">0</span></p>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+    </section>
+    
+    <section id="testimonials">
+        <h2>Customer Reviews</h2>
+        <div class="review-container">
+            <div class="review">
+                <p>"Absolutely delicious! The chocolate cake melted in my mouth."</p>
+                <cite>- Jane Doe</cite>
+            </div>
+            <div class="review">
+                <p>"Perfect for our anniversary. Highly recommend!"</p>
+                <cite>- John Smith</cite>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2>About Delicious Cakes</h2>
+        <p>Founded in 2020, we use organic ingredients to create unforgettable cakes. Each one is baked fresh daily.</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Get in Touch</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <textarea id="message" placeholder="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Delicious Cakes. Follow us on social media.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
